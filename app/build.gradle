@@ -40,3 +40,7 @@ dependencies {
 
 }
 apply plugin: 'com.google.gms.google-services'
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
